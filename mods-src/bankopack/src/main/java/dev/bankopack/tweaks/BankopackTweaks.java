@@ -45,6 +45,7 @@ public class BankopackTweaks {
         if (ModList.get().isLoaded("irons_spellbooks")) dev.bankopack.tweaks.world.AncientKnightNerf.register();
         if (ModList.get().isLoaded("spell_power") && ModList.get().isLoaded("rearm")) dev.bankopack.tweaks.world.MagicProtectionMerger.register();
         if (FMLEnvironment.dist == Dist.DEDICATED_SERVER) dev.bankopack.tweaks.world.ShutdownWatchdog.register();
+        if (FMLEnvironment.dist == Dist.DEDICATED_SERVER) dev.bankopack.tweaks.world.VoteRestart.register();
 
         if (FMLEnvironment.dist == Dist.CLIENT) {
             BankopackClient.init(modBus, container);
