@@ -22,7 +22,7 @@ hash = "b2779fc51b8ff3b83af96140a753b9476d9bef1fbe44604b4c8b88565ab73304"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "bd2ce2aa0f0ecf43e1c27ffeaff8acfb713c90cf420a31606f82492b4127cbe5"
+hash = "b944b4de2f68bf2c8d8da0ac877cfed6e1082ad0c20cd0a66108688c3c9daebc"
 
 [[files]]
 file = "config/cobblemon/main.json"
