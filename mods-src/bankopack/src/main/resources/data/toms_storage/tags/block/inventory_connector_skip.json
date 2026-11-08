@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "storagedrawers:controller", "required": false },
+    { "id": "storagedrawers:controller_io", "required": false },
+    { "id": "storagedrawers:framed_controller", "required": false },
+    { "id": "storagedrawers:framed_controller_io", "required": false }
+  ]
+}
