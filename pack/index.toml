@@ -310,8 +310,8 @@ hash = "603cdc47142b5aa5729cbbf265a473574c9e2b55561de4318e9842d3d4b3b995"
 metafile = true
 
 [[files]]
-file = "mods/bankopack-1.37.0.jar"
-hash = "9f4ff05e43c48cc3d3793bdbe834a9e271cf0ef0974e8fc549f933502338cd94"
+file = "mods/bankopack-1.38.0.jar"
+hash = "e50977dd8bbb1850a006112ef6d0878ff73d4cf98c07902d7bccfcd94d64baa2"
 
 [[files]]
 file = "mods/bard-more-rpg-classes.pw.toml"

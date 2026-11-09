@@ -12,6 +12,7 @@
     "gravestone.GraveUtilsMixin",
     "server.AutosaveMessageMixin",
     "server.NaturalSpawnerMixin",
+    "toms.BlockInventoryAccessMixin",
     "tbos.AdventureWorldManagerMixin"
   ],
   "injectors": {
