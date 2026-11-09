@@ -38,7 +38,7 @@ hash = "5badba4aded9fa02b018922a6930fe0f97875725344d578083cd1ec61c43d842"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
-hash = "67862d1368587745015bb1638baf4e2593aadf113682532c979c8197bd372e3e"
+hash = "654b5a6c86c529326176af00af192372547a27b616187051b98b3608cd671d88"
 
 [[files]]
 file = "config/defaultoptions/extra/config/inventoryprofilesnext/inventoryprofiles.json"
@@ -1456,6 +1456,11 @@ metafile = true
 [[files]]
 file = "mods/zombieimprovements.pw.toml"
 hash = "a23e8af3f529623440436cdbeaa711cc22d99ccee257910555c9a40ad73c7649"
+metafile = true
+
+[[files]]
+file = "resourcepacks/ae2-darkened.pw.toml"
+hash = "c143b09ddbd2305e339d5284e11497e22a68c8526a73f262bb931e37e3f7b62e"
 metafile = true
 
 [[files]]

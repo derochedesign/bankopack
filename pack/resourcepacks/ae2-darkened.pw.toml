@@ -1,0 +1,13 @@
+name = "AE2 Darkened"
+filename = "AE2-Darkened-V1.0.0-1.21.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ANfV7fEn/versions/vB8jf9US/AE2-Darkened-V1.0.0-1.21.1.zip"
+hash-format = "sha512"
+hash = "a9f66c018df80e98fdee0ceeda0efb83bbff31417c01660d30ce35d12d9b26181d3fa7d123f4cca2a3acfa44c36ecaaea94805909c86c73f9d42fe4fc5bdfe85"
+
+[update]
+[update.modrinth]
+mod-id = "ANfV7fEn"
+version = "vB8jf9US"
