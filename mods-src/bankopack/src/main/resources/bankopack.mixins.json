@@ -6,6 +6,8 @@
   "mixins": [
     "ae2.BasicCellInventoryMixin",
     "ae2.BasicStorageCellMixin",
+    "aether.TreasureChestAccess",
+    "aether.TreasureChestBlockMixin",
     "cobblemon.ItemConditionAdapterMixin",
     "gravestone.GraveUtilsMixin",
     "server.AutosaveMessageMixin",
