@@ -4,6 +4,8 @@
   "package": "dev.bankopack.tweaks.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "ae2.BasicCellInventoryMixin",
+    "ae2.BasicStorageCellMixin",
     "cobblemon.ItemConditionAdapterMixin",
     "gravestone.GraveUtilsMixin",
     "server.AutosaveMessageMixin",
