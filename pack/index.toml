@@ -311,7 +311,7 @@ metafile = true
 
 [[files]]
 file = "mods/bankopack-1.36.0.jar"
-hash = "38bda121894821182e8ecff93189e66b8e12f3961b49c21fc76bd9597ed73ba5"
+hash = "8122bb390da43744e071ac2db03fec92f767921997ee851acf185227d7315673"
 
 [[files]]
 file = "mods/bard-more-rpg-classes.pw.toml"

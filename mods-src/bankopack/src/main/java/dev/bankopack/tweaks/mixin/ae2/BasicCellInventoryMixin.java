@@ -9,6 +9,6 @@ import org.spongepowered.asm.mixin.injection.ModifyConstant;
 public abstract class BasicCellInventoryMixin {
     @ModifyConstant(method = "<init>", constant = @Constant(intValue = 63), require = 0)
     private int bankopack$liftTypeCap(int original) {
-        return 1023;
+        return 504;
     }
 }
