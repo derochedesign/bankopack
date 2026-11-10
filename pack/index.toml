@@ -215,6 +215,11 @@ hash = "bcc34f607a107a148928c80c8fdef326170975df392ce7f476a47df956b1fc5c"
 metafile = true
 
 [[files]]
+file = "mods/ae2utility.pw.toml"
+hash = "6d20cc0c946b51aeac5b9577ab67cd264e55d15b1b2a11f0ca31e771a87f2121"
+metafile = true
+
+[[files]]
 file = "mods/aeronama.pw.toml"
 hash = "2cec4eef1f111199f709fbae075070f8f395c2969cdf14db0e0a896e46dd16f7"
 metafile = true
