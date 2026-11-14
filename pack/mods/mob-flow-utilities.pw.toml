@@ -1,13 +1,13 @@
 name = "Mob Flow Utilities"
-filename = "mobflowutilities-3.1.10.11-mc-1.21.1.jar"
+filename = "mobflowutilities-3.1.10.9-mc-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/N2cTD3Ix/versions/JAUngGQO/mobflowutilities-3.1.10.11-mc-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/N2cTD3Ix/versions/HDr0dShy/mobflowutilities-3.1.10.9-mc-1.21.1.jar"
 hash-format = "sha512"
-hash = "8f73d94119bed69cfec10b0d561c25e9ee98158df364f6eb56c646671b61dd46b47b1a8816e3c499bd1c59addcde0921aa9c245c3ed5a52fbb423d0df0aaacb6"
+hash = "4bf7834ff3c990f4e12e87bee3e51ae8c6bf882ae25b879adabcd2ef0092bfb3ef049eaa91cb9d7c30370fc578a2ee1f0d08d49f1698205858df3a3f7e398909"
 
 [update]
 [update.modrinth]
 mod-id = "N2cTD3Ix"
-version = "JAUngGQO"
+version = "HDr0dShy"
