@@ -7,6 +7,7 @@
     "ae2.BasicCellInventoryMixin",
     "ae2.BasicStorageCellMixin",
     "aether.TreasureChestAccess",
+    "apothic.EnchLibraryCapMixin",
     "aether.TreasureChestBlockMixin",
     "cobblemon.ItemConditionAdapterMixin",
     "gravestone.GraveUtilsMixin",
