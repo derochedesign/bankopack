@@ -315,8 +315,8 @@ hash = "603cdc47142b5aa5729cbbf265a473574c9e2b55561de4318e9842d3d4b3b995"
 metafile = true
 
 [[files]]
-file = "mods/bankopack-1.39.0.jar"
-hash = "da39fc6dab87bb967131b6ddeb7004c067d3d45e06b9a5e828276d3652e760bd"
+file = "mods/bankopack-1.40.0.jar"
+hash = "4b76e0e75e418f3d8d5e1c9d36f9fb86d95a17fbc17bd4d692d62ab5bd706d6c"
 
 [[files]]
 file = "mods/bard-more-rpg-classes.pw.toml"
@@ -996,6 +996,11 @@ metafile = true
 [[files]]
 file = "mods/minecraft-transit-railway.pw.toml"
 hash = "eb92edf4c96950bdb86d46f96aad2ed20bda469db60be70817215408cda3a692"
+metafile = true
+
+[[files]]
+file = "mods/mob-flow-utilities.pw.toml"
+hash = "0e2afc353e23657d4135f7ec80493143b86d21d65fab8c71556dc152a0cd8d54"
 metafile = true
 
 [[files]]

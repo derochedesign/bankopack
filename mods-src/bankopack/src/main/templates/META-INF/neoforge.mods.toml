@@ -126,3 +126,11 @@ config="bankopack.mixins.json"
     versionRange="*"
     ordering="AFTER"
     side="BOTH"
+
+# Disables every recipe except the flow pads, fan and fan modules, so our data must load after it.
+[[dependencies.${mod_id}]]
+    modId="mobflowutilities"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"

@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mobflowutilities:bane_of_arthropods_module",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:collector",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:controller",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:damage_pad",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:dark_glass",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:empty_gene_vial",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:fire_aspect_module",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:gene_sample_vial",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:genesis_chamber",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:glimmer_lamp",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:glimmer_sprout",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:gloom_spore",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:life_catalyst",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:looting_module",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:mob_catcher",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:pad_wrench",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:radius_increase_module",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:sharpness_module",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:smite_module",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:speed_module",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:dark_dirt",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:glimmer_grass",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:gigatank",
+      "required": false
+    },
+    {
+      "id": "mobflowutilities:liquid_xp_bucket",
+      "required": false
+    }
+  ]
+}
