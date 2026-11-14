@@ -41,6 +41,8 @@ dependencies {
     // FTB Chunks' claim lookup, used only when it is installed.
     compileOnly("dev.ftb.mods:ftb-chunks-neoforge:${ftb_chunks_version}") { transitive = false }
     compileOnly("dev.ftb.mods:ftb-library-neoforge:${ftb_library_version}") { transitive = false }
+    // AE2's crafting-grid fill helper, used only by a client mixin when AE2 Utility is installed.
+    compileOnly("maven.modrinth:ae2:KDnFUmMm") { transitive = false }
 }
 
 var generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {

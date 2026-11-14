@@ -19,6 +19,7 @@
     "defaultRequire": 0
   },
   "client": [
+    "client.Ae2UtilityCraftingTransferMixin",
     "client.GuiScaleMixin",
     "client.PauseScreenMixin"
   ]
