@@ -30,7 +30,7 @@ hash = "ad668a74a87a99c53d18b52f73e0a0a006839177a025c71d8ef2827a48a3cf4e"
 
 [[files]]
 file = "config/cobblemon/spawning/best-spawner-config.json"
-hash = "a99e79cdd3bbc9305c305a0d3fa25f196150af4e1bb27a4c8bbf2537ef397676"
+hash = "dd76382b056f9a0449a6d03cbde30eed80bda503c507175de8388fb93245af98"
 
 [[files]]
 file = "config/critical_strike/server_config.json"
