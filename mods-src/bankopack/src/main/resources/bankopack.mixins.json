@@ -21,6 +21,8 @@
   },
   "client": [
     "client.Ae2UtilityCraftingTransferMixin",
+    "client.DisconnectedScreenMixin",
+    "client.LoginRetryMixin",
     "client.GuiScaleMixin",
     "client.PauseScreenMixin"
   ]
