@@ -10,6 +10,7 @@
     "apothic.EnchLibraryCapMixin",
     "aether.TreasureChestBlockMixin",
     "cobblemon.ItemConditionAdapterMixin",
+    "cobblemon.LegendaryDespawnMixin",
     "gravestone.GraveUtilsMixin",
     "server.AutosaveMessageMixin",
     "server.NaturalSpawnerMixin",
