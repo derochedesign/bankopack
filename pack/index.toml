@@ -126,7 +126,7 @@ hash = "d37470a9acd9368d82dde1b33ed52cdbb201e81d4ea811bc3b0cbc10800ddf33"
 
 [[files]]
 file = "config/grindenchantments/server.json"
-hash = "452c6e223a4cfef59c8ed382a183fa4c15ffe3518b5bbff3e2a85f5529fd5085"
+hash = "ef43fa6bbe74d67d8d1bc8b6ef2bef9919760eb0389a918417d78f655ceed943"
 
 [[files]]
 file = "config/particlerain/config.json"

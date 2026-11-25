@@ -1,6 +1,6 @@
 {
   "reset_repair_cost": {
-    "enabled": false,
+    "enabled": true,
     "catalyst_items": "minecraft:diamond",
     "requires_enchantment": true,
     "cost_function": {
