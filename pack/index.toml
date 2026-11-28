@@ -142,6 +142,10 @@ hash = "82ff304ca30f125cc33378ccdc35564941a8910240266ee7107dbfbac428e755"
 metafile = true
 
 [[files]]
+file = "config/quark-common.toml"
+hash = "38d8d86f9c5804a82f0c2043bfa875fec607b254446b281a256c66194c098b2b"
+
+[[files]]
 file = "config/rctmod-server.toml"
 hash = "37bec8e81fc06e7e88e746f86f3e0ab821b31a9e36bed052a18413383bcff404"
 
