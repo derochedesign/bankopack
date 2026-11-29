@@ -37,6 +37,10 @@ file = "config/cobblemon/spawning/best-spawner-config.json"
 hash = "dd76382b056f9a0449a6d03cbde30eed80bda503c507175de8388fb93245af98"
 
 [[files]]
+file = "config/create-server.toml"
+hash = "eef0f33670719380d94c7cb2566c32bc06d98b8e35c778304c067514ef30af7f"
+
+[[files]]
 file = "config/critical_strike/server_config.json"
 hash = "5badba4aded9fa02b018922a6930fe0f97875725344d578083cd1ec61c43d842"
 
