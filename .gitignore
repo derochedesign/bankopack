@@ -14,3 +14,6 @@ mods-src/*/build/
 mods-src/*/.gradle/
 mods-src/*/run/
 __pycache__/
+
+# Local compile-only jars (see mods-src/bankopack/build.gradle)
+mods-src/*/libs/
